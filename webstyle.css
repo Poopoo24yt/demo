@@ -1,0 +1,518 @@
+/* Remove Basic Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;              
+  margin: 0;                 
+  display: flex;
+  font-family: Arial, sans-serif;
+  flex-direction: column;    /
+}
+/* Fixing Layout for Footer*/
+main {
+  flex: 1;                   
+}
+
+/* Navigation Bar Design */
+.navbar, .navbar2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #4a148c, #7b1fa2);
+  padding: 12px 24px;
+  color: #fff;
+}
+
+/* For Logo and other Stuff */
+.logo,
+.abtUs {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* left side of navigation bar */
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Size of search Icon and change cursor  */
+.search-icon {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* For nav-links (clickable stuff sa navigation bars) */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+
+/* For designs n UX (responsive UI)*/
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive Navigation */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-links.show {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background: #6a1b9a;
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+/* Dropdown Menu (the one in the mosst right side that u can hover) */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.hamburger {
+  font-size: 1.4rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.burgir-drop-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #fff;
+  color: #333;
+  list-style: none;
+  padding: 10px 0;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: none;
+  width: 150px;
+}
+
+.burgir-drop-menu li {
+  padding: 10px 20px;
+}
+
+.burgir-drop-menu li a {
+  display: block;
+  text-decoration: none;
+  color: #4a148c;
+  font-weight: bold;
+}
+
+.burgir-drop-menu li:hover {
+  background: #f0f0f0;
+}
+
+.dropdown:hover .burgir-drop-menu {
+  display: block;
+}
+
+/* For Login Page */
+.container {
+  height: calc(100vh - 56px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The box in surrounding the login stuff located right at the center of the login page*/
+.login-box {
+  border: 3px solid #7b1fa2;
+  border-radius: 20px;
+  padding: 30px;
+  width: 300px;
+  box-sizing: border-box;
+}
+
+.login-box h2 {
+  margin: 0 0 15px 0;
+  font-weight: normal;
+}
+
+/* Signup Prompt (not clickable)(for simulation only)*/
+.signup-prompt {
+  font-size: 12px;
+  text-align: right;
+  margin: -10px 0 10px 0;
+}
+
+.signup-prompt a {
+  text-decoration: underline;
+  color: #4a148c;
+}
+
+/* Input Fields */
+.input-field {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 15px 10px;
+  font-size: 16px;
+  border: 3px solid #4a148c;
+  border-radius: 15px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+input[type="password"]::placeholder {
+  color: #b2b2b2;
+}
+
+/* Forgot Password (does not work, for simulation only) */
+.forgot-password {
+  font-size: 12px;
+  text-align: right;
+  margin-top: -15px;
+  margin-bottom: 25px;
+}
+
+/* Login Button */
+button.login-btn {
+  background: linear-gradient(90deg, #4a148c, #7b1fa2);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 15px 40px;
+  cursor: pointer;
+  font-size: 16px;
+  display: block;
+  margin-left: auto;
+}
+
+button.login-btn:active {
+  background-color: #333;
+  transform: scale(0.95);
+}
+
+/* Dashboard Page */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 10px
+}
+article {
+    background: linear-gradient(90deg, #4a148c, #7b1fa2);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #ffffff;   
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  background: linear-gradient(90deg, #4a148c, #7b1fa2);
+}
+
+/* Just for Responsive UI stuff*/
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* footer layout */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: linear-gradient(90deg, #4a148c, #7b1fa2);
+    color: white;
+}
+
+/* Product page layout*/
+.products {
+  padding:40px;
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px
+}
+
+/* The actual product boxes*/
+.product{
+  background:white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border: 3px solid #7b1fa2;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+  display: flex;              
+  flex-direction: column;     /* so contents will be stacked*/
+  justify-content: space-between;
+}
+
+/* designs */
+.genrenames{
+  display: flex;
+  padding-top: 40px;
+  padding-left: 50px;
+  padding-bottom: 20px;
+}
+
+/* For image to fit and adjust (avoid overlap)*/
+.product img {
+  width: 100%;        
+  height: auto;       
+  object-fit: cover;  
+  border-radius: 8px; 
+}
+
+/* Design */
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #388e3c;       
+  margin-top: 10px;
+  display: block;
+  text-align: left;
+}
+
+/* Hovering effect for responsiveness */
+.product:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* for Add to cart page layout (for the individual items)*/
+.add-to-cart {
+  background-color: #7b1fa2;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* for responsiveness again*/
+.add-to-cart:hover {
+  background-color: #9c27b0;
+  transform: scale(1.05);
+}
+
+/* Whole layout of the cart page design */
+.cart-container {
+  width: 95%;   
+  height: 95%;
+  max-width: none; 
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 32px;
+}
+
+/* Design in the About Us page*/
+h1 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+/* Header in the cart page*/
+.cart-header {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr 1fr;
+  font-weight: bold;
+  font-size: 14px;
+  color: #666;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  padding-left: 110px;
+  gap: 10px
+}
+
+/* Layout of the item in carts (photo of item, item name, price, quantity, total, remove)*/
+.cart-item {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  padding: 16px;
+  margin-bottom: 16px;              
+  
+  border: 3px solid #7b1fa2;        
+  border-radius: 20px;              
+  box-sizing: border-box;
+  
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  background-color: #fff;           
+}
+
+/* for responsiveness */
+.cart-item:hover {
+  background-color: #f9f9ff;   /* subtle highlight */
+  transform: translateY(-3px);
+}
+
+/* design*/
+.product-info {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* design */
+.product-image {
+  width: 72px;
+  height: 72px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;          
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* for fitting image (avoid overlap)*/
+.product-image img {
+  width: 100%;               
+  height: 100%;             
+  object-fit: cover;         
+  border-radius: 8px;        
+}
+
+/* design */
+.product-title {
+  font-weight: bold;
+  color: #222;
+}
+
+/* design */
+.product-variation {
+  font-size: 13px;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* design (cart items)*/
+.pricepro, .quantity, .total {
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+}
+
+/* layout purposes */
+.actions {
+  text-align: center;
+}
+
+/*  */
+.actions button {
+  background: none;
+  border: none;
+  color: #e11d48;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  text-decoration: underline;
+}
+
+.abtUs a:link, a:visited, a:hover, a:active {
+    color: inherit;      
+    text-decoration: none; 
+}
+
+.thick-divider {
+    height: 5px;
+    background-color: #7b1fa2;
+    width: 100%;
+}
+
+
+.main-content-container {
+    position: relative; 
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+                0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+    min-height: 500px; 
+}
+
+
+
+.main-content-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("backgroundbook.jpg"); 
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px); 
+    transform: scale(1.1); 
+    z-index: -1; 
+}
+
+
+/* About Us Section */
+.about-section {
+    text-align: center;
+    padding: 8rem 2rem; 
+}
+
+.about-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #1a1a1a;
+    letter-spacing: -1px;
+}
+
+/* Content Detail Section */
+.content-section {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #ffffff;
+    height: 100%;
+}
+
+/* About us page js for layout*/
+.content-wrapper h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    color: #333333;
+}
+
+
+
